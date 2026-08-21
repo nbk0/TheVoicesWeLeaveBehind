@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b23benxolpp4c"
-path="res://.godot/imported/buto.png-aed03b86bcbe7fce708f07382e5c3985.ctex"
+uid="uid://c0ekk4rfury2x"
+path="res://.godot/imported/Tileset_bello.png-ee186982f4ce2d21fd6e75668de38815.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://buto.png"
-dest_files=["res://.godot/imported/buto.png-aed03b86bcbe7fce708f07382e5c3985.ctex"]
+source_file="res://Sprites/Tileset_bello.png"
+dest_files=["res://.godot/imported/Tileset_bello.png-ee186982f4ce2d21fd6e75668de38815.ctex"]
 
 [params]
 

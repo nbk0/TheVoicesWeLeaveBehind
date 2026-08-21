@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c0ekk4rfury2x"
-path="res://.godot/imported/Tileset_bello.png-e97671a56309f753f940cfaa561ef631.ctex"
+uid="uid://cq4wauyahpm1l"
+path="res://.godot/imported/cespuglioButo.png-284d04995bb988d814d9a4180b816c50.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Tileset_bello.png"
-dest_files=["res://.godot/imported/Tileset_bello.png-e97671a56309f753f940cfaa561ef631.ctex"]
+source_file="res://Sprites/cespuglioButo.png"
+dest_files=["res://.godot/imported/cespuglioButo.png-284d04995bb988d814d9a4180b816c50.ctex"]
 
 [params]
 

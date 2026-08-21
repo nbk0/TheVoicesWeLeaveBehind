@@ -3,8 +3,7 @@ extends CharacterBody2D
 @export var movementSpeed:int = 64 #pixels/sec
 @export var isRunning:bool = false
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	var vel = Vector2.ZERO
 	
 	if Input.is_action_pressed("move_right"):
@@ -18,10 +17,10 @@ func _process(delta: float) -> void:
 		
 	if Input.is_action_just_pressed("cancel") and not isRunning:
 		isRunning = true
-		print("running started")
+		#print("running started")
 	elif Input.is_action_just_released("cancel") and isRunning:
 		isRunning = false
-		print("running ended")
+		#print("running ended")
 		
 	if isRunning:
 		movementSpeed = 128

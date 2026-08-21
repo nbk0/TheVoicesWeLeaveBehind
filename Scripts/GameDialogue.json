@@ -1,0 +1,14 @@
+{
+	"Dialogues":{
+		"ButoCespuglio":{
+			"NPCName": "Butoshi",
+			"Sprite": "",
+			"Text": ["sono buto","e sono gay"]
+		},
+		"GiovanniRana":{
+			"NPCName":"big giovanni",
+			"Sprite": "",
+			"Text": ["sono giovanni rana","io faccio i tortellini"]
+		}
+	}
+}

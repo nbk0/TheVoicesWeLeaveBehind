@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://i5k76p0ln7oj"
-path="res://.godot/imported/balgo.png-ee2ed10dfc15a710a7bece0a517113a7.ctex"
+path="res://.godot/imported/balgo.png-11cd71e5249f98de6a5f2cce97789ba8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://balgo.png"
-dest_files=["res://.godot/imported/balgo.png-ee2ed10dfc15a710a7bece0a517113a7.ctex"]
+source_file="res://Sprites/balgo.png"
+dest_files=["res://.godot/imported/balgo.png-11cd71e5249f98de6a5f2cce97789ba8.ctex"]
 
 [params]
 

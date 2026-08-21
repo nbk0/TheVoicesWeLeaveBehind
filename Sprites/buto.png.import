@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cq4wauyahpm1l"
-path="res://.godot/imported/cespuglioButo.png-92e1d4f910ba0f9742b832d00736660a.ctex"
+uid="uid://b23benxolpp4c"
+path="res://.godot/imported/buto.png-3e6a7aeba8402a2b1e6f7462d8bfd98d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://cespuglioButo.png"
-dest_files=["res://.godot/imported/cespuglioButo.png-92e1d4f910ba0f9742b832d00736660a.ctex"]
+source_file="res://Sprites/buto.png"
+dest_files=["res://.godot/imported/buto.png-3e6a7aeba8402a2b1e6f7462d8bfd98d.ctex"]
 
 [params]
 
