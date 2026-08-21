@@ -1,11 +1,5 @@
-extends Sprite2D
+extends "res://Scripts/NPCInteraction.gd"
 
-@export var npc_name: String = "buto"
-@export_multiline var dialogue_text: Array[String] = [
-	"sono buto",
-	"e sono gay"
-]
 
-func interact():
-	# Qui puoi avviare il tuo sistema di dialoghi (UI)
-	print(npc_name, ": ", dialogue_text[0])
+func event():
+	get_node("../Buto").visible = true

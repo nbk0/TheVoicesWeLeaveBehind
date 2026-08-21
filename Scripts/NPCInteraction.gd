@@ -15,8 +15,7 @@ func _ready() -> void:
 func interact() -> void:
 	if dialogue_data.has("Dialogues") and dialogue_data["Dialogues"].has(dialogID):
 		var dialog = dialogue_data["Dialogues"][dialogID]
-		for i in dialog["Text"]:
-			print(dialog["NPCName"], ": ", i)
+		print(dialog["NPCName"], ": ", dialog["Text"][0])
 	else:
 		print("Errore: Chiave dialog '", dialogID, "' non trovata nel JSON.")
 	pass
